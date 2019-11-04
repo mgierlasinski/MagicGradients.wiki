@@ -14,13 +14,13 @@ Most Linear Repeating Gradients use `px` as gradient stops and it's not correctl
 
 Here is an example of converting one of our gradients from `px` to `%`:
 
-<img src="..\Assets\RepeatedAngularGradient.png" height="280">
+<img src="https://github.com/mgierlasinski/MagicGradients/blob/master/Assets/RepeatedAngularGradient.png" height="280">
 
 It's created from four `repeating-linear-gradient` and one `linear-gradient`. All repeating gradients created with `px` as gradient stops.
 
 We will focus on the **first** one because correction procedure is the same for all `repeating-linear-gradients`
 
-<img src="..\Assets\PartOfRepeatedAngularGradient.png" height="280">
+<img src="https://github.com/mgierlasinski/MagicGradients/blob/master/Assets/PartOfRepeatedAngularGradient.png" height="280">
 
 ```css
 repeating-linear-gradient(0deg, 
