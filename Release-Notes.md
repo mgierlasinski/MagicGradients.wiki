@@ -1,4 +1,5 @@
 ## Magic Gradients 1.1.0
+[New features blog post](https://link.medium.com/4uRScSzdd6)
 ### Features
 * `GradientView`, `LinearGradient` and `RadialGradient` properties are now dynamic, they will trigger repainting of `GradientView` when any data changes. It can be usefull to change gradients in runtime or even **do some animations** with  [Xamarin.Forms animation system](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/animation/custom) (look into `Playground` project for examples).
 * Added Bindable Properties - bind gradient data with your View Model
