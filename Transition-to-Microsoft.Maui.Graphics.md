@@ -18,7 +18,7 @@
 ### Radial Gradient
 | Property | Native | Skia | Notes |
 | -------- | ------ | ---- | ----- |
-| Center | :heavy_check_mark: | :heavy_check_mark: | Xamarin.Forms.Point |
+| Center | :heavy_check_mark: | :heavy_check_mark: | Microsoft.Maui.Graphics.Point |
 | RadiusX | :heavy_check_mark: | :heavy_check_mark: | |
 | RadiusY | :x: | :heavy_check_mark: | RadialGradientPaint allows only Circle |
 | IsRepeating | :x: | :heavy_check_mark: | Missing property in RadialGradientPaint |
