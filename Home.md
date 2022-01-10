@@ -5,3 +5,4 @@ Welcome to the Magic Gradients wiki!
 
 ## Roadmap
 - [Transition to Microsoft.Maui.Graphics](https://github.com/mgierlasinski/MagicGradients/wiki/Transition-to-Microsoft.Maui.Graphics)
+- [Magic Gradients v2 breaking changes](https://github.com/mgierlasinski/MagicGradients/wiki/Magic-Gradients-v2-breaking-changes)
