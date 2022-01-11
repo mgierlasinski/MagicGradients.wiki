@@ -17,5 +17,11 @@
 - `CssGradientsSource` renamed to `CssGradient`
 
 ## Gradient Builder
+Builder is now using interfaces instead of concrete implementations: `IGradient`, `ILinearGradient`, `IRadialGradient`, `IGradientStop`. By default builder is constructing gradients with `GradientFactory` from Core. Gradients created with this type of factory are not `BindableObject`, it can be overridden by using `XamlGradientFactory` available in `MagicGradients.Forms` package:
 
-- `Radius` method renamed to `Resize`
+``` c#
+GlobalSetup.Current.UseFactory(new XamlGradientFactory());
+```
+- `IGradient`- `Stops` property changed to `GetStops()` method
+- `Radius()` method renamed to `Resize()`
+- `ToSource()` extension method renamed to `BuildSource()`
